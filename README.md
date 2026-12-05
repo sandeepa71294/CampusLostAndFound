@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Campus Lost & Found
 
 Practical Tutorial 09 — Mobile Application Development.
@@ -17,3 +18,6 @@ This Expo React Native application uses Firebase Cloud Firestore to publish lost
 Add a sample lost notice, add a found notice, filter, edit, toggle status, and delete. Verify changes in Firebase Console. Save your actual app and database screenshots in `Output_Screens` before submitting the repository link.
 
 The UI is an implementation of the incomplete UI section of the lab sheet, not a verbatim copy.
+=======
+"# CampusLostAndFound" 
+>>>>>>> f4921306e63c0d24d43312c10a06dc55169c4221
